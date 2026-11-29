@@ -1,24 +1,8 @@
 {
   "schema": 1,
-  "calculated_at": "2026-11-28T20:55:47.911199+02:00",
+  "calculated_at": "2026-11-29T02:36:09.028467+02:00",
   "timezone": "Asia/Jerusalem",
   "weeks": [
-    {
-      "target_shabbat": "2026-11-14",
-      "hebrew_date": "ד׳ כסלו תשפ״ז",
-      "israel": {
-        "en": "Toldos",
-        "he": "תולדות"
-      },
-      "diaspora": {
-        "en": "Toldos",
-        "he": "תולדות"
-      },
-      "different_readings": false,
-      "festival": null,
-      "festival_he": null,
-      "has_weekly_parashah": true
-    },
     {
       "target_shabbat": "2026-11-21",
       "hebrew_date": "י״א כסלו תשפ״ז",
@@ -2525,6 +2509,22 @@
       "diaspora": {
         "en": "Vayeitzei",
         "he": "ויצא"
+      },
+      "different_readings": false,
+      "festival": null,
+      "festival_he": null,
+      "has_weekly_parashah": true
+    },
+    {
+      "target_shabbat": "2029-11-24",
+      "hebrew_date": "י״ז כסלו תש״צ",
+      "israel": {
+        "en": "Vayishlach",
+        "he": "וישלח"
+      },
+      "diaspora": {
+        "en": "Vayishlach",
+        "he": "וישלח"
       },
       "different_readings": false,
       "festival": null,
