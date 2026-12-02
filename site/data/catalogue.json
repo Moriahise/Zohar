@@ -104,6 +104,19 @@
       },
       "target_shabbat": "2026-11-28",
       "category": "zohar"
+    },
+    {
+      "id": "5787-2026-12-05",
+      "title": {
+        "en": "The righteous within a troubled family story",
+        "he": "הצדיק בתוך סיפור משפחתי סוער"
+      },
+      "parashah": {
+        "en": "Vayeishev",
+        "he": "וישב"
+      },
+      "target_shabbat": "2026-12-05",
+      "category": "zohar"
     }
   ]
 }
