@@ -1,0 +1,46 @@
+{
+  "sources": [
+    "zohar",
+    "moharan"
+  ],
+  "title": {
+    "en": "Further study",
+    "he": "לימוד נוסף"
+  },
+  "button": {
+    "en": "Further study",
+    "he": "לימוד נוסף"
+  },
+  "tabs": [
+    {
+      "key": "sulam",
+      "en": "Sulam",
+      "he": "הסולם"
+    },
+    {
+      "key": "classical",
+      "en": "Commentaries",
+      "he": "מפרשים"
+    },
+    {
+      "key": "zohar",
+      "en": "DailyZohar",
+      "he": "דיילי זוהר"
+    },
+    {
+      "key": "moharan",
+      "en": "Likutei Moharan",
+      "he": "ליקוטי מוהר״ן"
+    },
+    {
+      "key": "reference",
+      "en": "Reference",
+      "he": "כלי עזר"
+    }
+  ],
+  "site": {
+    "en": "ZOHAR",
+    "he": "זוהר",
+    "mark": "ז"
+  }
+}

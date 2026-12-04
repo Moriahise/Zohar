@@ -33,13 +33,18 @@ jobs:
           for item in json.loads((root/'data/catalogue.json').read_text())['editions']:
               assert (root/'shiur'/item['id']/'index.html').is_file()
           PY
+      - name: Add further study (DailyZohar, Likutei Moharan) to a deployment copy
+        run: |
+          python3 -m unittest discover -s reader/tests -q
+          cp -r site _site
+          python3 reader/parashah_panel.py --site _site
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
         with:
           enablement: true
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b
         id: package
         with:
-          path: site
+          path: _site
           name: website-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Wait for the uploaded package to appear in this run
         env:
