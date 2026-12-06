@@ -97,6 +97,15 @@ class TranslationTests(unittest.TestCase):
             if entry["status"] == "approved":
                 self.assertTrue(entry.get("approved_by") and entry.get("approved_on"), pid)
 
+    def test_siddur_entries_belong_to_a_heading_or_paragraph(self):
+        keys = {key for _, _, key, _, _ in TR.siddur_blocks()}
+        self.assertTrue(keys and all(re.fullmatch(r"\d+:[A-Z]\d+-?[A-Z]?\d*", k) for k in keys))
+        for key, entry in TR.load("siddur")["paragraphs"].items():
+            self.assertIn(key, keys)
+            self.assertTrue(entry.get("en", "").strip(), key)
+        self.assertFalse(TR.has_words("⟨יוד⟩ ⟨הי⟩ ⟨ואו⟩ ⟨הי⟩"))
+        self.assertTrue(TR.has_words("וְיִטֹּוֽל יָדָיו ⟨יוד⟩"))
+
     def test_drafts_stay_off_the_website_unless_previewing(self):
         fake = {"work": "nahar-shalom", "paragraphs": {"2a-1": {"en": "draft text", "status": "draft"},
                                                        "2a-2": {"en": "approved text", "status": "approved", "approved_by": "X", "approved_on": "2026-12-06"}}}
