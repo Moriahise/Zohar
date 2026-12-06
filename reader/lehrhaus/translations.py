@@ -22,6 +22,7 @@ import argparse
 import gzip
 import json
 import os
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -120,6 +121,27 @@ def ns_paragraphs():
     return [(s["id"], p["id"], p["he"]) for s in source("nahar-shalom")["sections"] for p in s["paras"]]
 
 
+NAME = re.compile(r"⟨[^⟩]*⟩")
+LETTER = re.compile(r"[א-ת]")
+
+
+def siddur_blocks():
+    """[(volume id, pdf page, key "volume:block", kind h|p, Hebrew)] for every heading and paragraph of the Siddur.
+    Table rows (name combinations, squares) are left out: they are not translated."""
+    out = []
+    for volume in source("siddur")["volumes"]:
+        for page in volume["pages"]:
+            for block in page["blocks"]:
+                if block["k"] in ("h", "p") and block.get("i"):
+                    out.append((volume["id"], page["pdf"], f'{volume["id"]}:{block["i"]}', block["k"], block["t"]))
+    return out
+
+
+def has_words(he):
+    """True when a block has Hebrew words of its own besides divine names and letter combinations."""
+    return len(LETTER.findall(NAME.sub(" ", he))) >= 2
+
+
 def select(work, targets):
     data = load(work)
     chosen = []
@@ -141,7 +163,12 @@ def status():
                            "words_drafted": sum(len(he.split()) for _, pid, he in paragraphs if pid in data),
                            "words_total": sum(len(he.split()) for _, _, he in paragraphs)}
     siddur = load("siddur")["paragraphs"]
-    out["siddur"] = {"drafted": len(siddur), "approved": sum(1 for e in siddur.values() if e.get("status") == "approved")}
+    blocks = [b for b in siddur_blocks() if has_words(b[4])]
+    out["siddur"] = {"blocks": len(blocks),
+                     "drafted": sum(1 for b in blocks if b[2] in siddur),
+                     "approved": sum(1 for b in blocks if siddur.get(b[2], {}).get("status") == "approved"),
+                     "words_drafted": sum(len(b[4].split()) for b in blocks if b[2] in siddur),
+                     "words_total": sum(len(b[4].split()) for b in blocks)}
     for work in WORKS:
         out[work]["standing_approval"] = approval(work)
     return out
@@ -158,7 +185,8 @@ def todo(work, limit=6):
 
 def add(work, drafts, pass_no, by):
     data = load(work)
-    known = {pid for _, pid, _ in ns_paragraphs()} if work == "nahar-shalom" else None
+    known = ({pid for _, pid, _ in ns_paragraphs()} if work == "nahar-shalom"
+             else {key for _, _, key, _, _ in siddur_blocks()})
     added = skipped = 0
     for pid, en in drafts.items():
         if known is not None and pid not in known:
