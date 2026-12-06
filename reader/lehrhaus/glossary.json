@@ -1,0 +1,1079 @@
+{
+ "about": {
+  "en": "A reading aid for the Zohar, Nahar Shalom and the Siddur HaRashash: the main concepts of Lurianic Kabbalah in short, and the abbreviations the Rashash writes. Explanations, not translations. Written for this website (AI-assisted, December 2026); to be checked by the editors.",
+  "he": "עזר קריאה לזוהר, לנהר שלום ולסידור הרש״ש: מושגי היסוד של קבלת האר״י בקצרה וראשי התיבות שהרש״ש כותב. ביאורים, לא תרגומים. נכתב לאתר זה (בסיוע בינה מלאכותית, כסלו תשפ״ז); טעון בדיקת העורכים."
+ },
+ "concepts": [
+  {
+   "id": "ein-sof",
+   "en": "Ein Sof",
+   "he": "אין סוף",
+   "def_en": "“Without end”: the Infinite, beyond every name and attribute. All light in the worlds is drawn from it; in the kavanot every union is made “through the flow of Ein Sof”.",
+   "def_he": "האור שאין לו סוף, שלמעלה מכל שם ותואר. ממנו נמשך כל אור שבעולמות; בכוונות כל יחוד נעשה „על ידי שפע אין סוף“.",
+   "patterns": [
+    "אין סוף",
+    "אינסוף",
+    "א\"ס",
+    "אין סוף ברוך הוא"
+   ]
+  },
+  {
+   "id": "adam-kadmon",
+   "en": "Adam Kadmon",
+   "he": "אדם קדמון",
+   "def_en": "“Primordial Man”: the first and highest configuration after the contraction (tzimtzum). The lights that came out of its eyes, ears, nose and mouth are the source of all the worlds below it.",
+   "def_he": "הפרצוף הראשון והעליון שאחר הצמצום. האורות שיצאו מעיניו, אוזניו, חוטמו ופיו הם שורש כל העולמות שתחתיו.",
+   "patterns": [
+    "אדם קדמון",
+    "א\"ק",
+    "אדם קדמאה עילאה"
+   ]
+  },
+  {
+   "id": "atik",
+   "en": "Atik Yomin",
+   "he": "עתיק יומין",
+   "def_en": "“The Ancient of Days”: the innermost and highest configuration of Atzilut, the root of Keter. The Zohar calls it Atika Kadisha, “the Holy Ancient One”.",
+   "def_he": "הפרצוף הפנימי והעליון שבאצילות, שורש הכתר. בזוהר נקרא עתיקא קדישא.",
+   "patterns": [
+    "עתיק יומין",
+    "עתיקא קדישא",
+    "עתיקא",
+    "עתיקא דעתיקין",
+    "עתיק"
+   ]
+  },
+  {
+   "id": "arich-anpin",
+   "en": "Arich Anpin",
+   "he": "אריך אנפין",
+   "def_en": "“The Long Face” (the Long-suffering): the configuration of Keter in Atzilut. It clothes itself in all the configurations below it, and its thirteen attributes of mercy sweeten judgment.",
+   "def_he": "פרצוף הכתר שבאצילות. הוא מתלבש בכל הפרצופים שתחתיו, ובי״ג תיקוני דיקנא שלו נמתקים הדינים.",
+   "patterns": [
+    "אריך אנפין",
+    "אריכא",
+    "א\"א",
+    "אריך"
+   ]
+  },
+  {
+   "id": "abba-imma",
+   "en": "Abba and Imma",
+   "he": "אבא ואמא",
+   "def_en": "“Father and Mother”: the configurations of Chochmah and Binah. Their union gives the “brains” (mochin) to Ze'ir Anpin and Nukva. Israel-Saba and Tevunah (ישסו״ת) are their lower aspect.",
+   "def_he": "פרצופי החכמה והבינה. מזיווגם נמשכים המוחין לזעיר אנפין ולנוקביה. ישראל סבא ותבונה (ישסו״ת) הם בחינתם התחתונה.",
+   "patterns": [
+    "אבא ואמא",
+    "אבא ואימא",
+    "או\"א",
+    "אימא עילאה",
+    "אמא עילאה",
+    "ישסו\"ת",
+    "ישראל סבא ותבונה",
+    "תבונה"
+   ]
+  },
+  {
+   "id": "zeir-anpin",
+   "en": "Ze'ir Anpin",
+   "he": "זעיר אנפין",
+   "def_en": "“The Small Face”: the configuration of the six sefirot from Chesed to Yesod. In the Zohar it is “the Holy One, blessed be He”, the Heavens, Jacob and the written Torah.",
+   "def_he": "הפרצוף של שש הספירות מחסד עד יסוד. בזוהר הוא „קודשא בריך הוא“, השמים, יעקב ותורה שבכתב.",
+   "patterns": [
+    "זעיר אנפין",
+    "ז\"א",
+    "זעירא",
+    "קודשא בריך הוא",
+    "קב\"ה",
+    "קוב\"ה",
+    "קבה\"ו",
+    "דכורא"
+   ]
+  },
+  {
+   "id": "nukva",
+   "en": "Nukva · the Shechinah",
+   "he": "נוקבא · השכינה",
+   "def_en": "“The Female”: the configuration of Malchut, partner of Ze'ir Anpin. The Zohar calls her the Shechinah, the Matronita, the Community of Israel, the moon and the oral Torah.",
+   "def_he": "פרצוף המלכות, בת זוגו של זעיר אנפין. בזוהר נקראת שכינתא, מטרוניתא, כנסת ישראל, סיהרא ותורה שבעל פה.",
+   "patterns": [
+    "נוקבא",
+    "נוק'",
+    "נוקביה",
+    "שכינתא",
+    "שכינה",
+    "שכינתיה",
+    "מטרוניתא",
+    "כנסת ישראל",
+    "סיהרא",
+    "רחל"
+   ]
+  },
+  {
+   "id": "yichud",
+   "en": "Union (yichud, zivvug)",
+   "he": "יחוד וזיווג",
+   "def_en": "The joining of the male and female configurations, above all Ze'ir Anpin and Nukva (זו״ן), through which blessing flows down to the worlds. Every kavanah of the Rashash aims at such a union.",
+   "def_he": "חיבור הפרצופים הדכר והנוקבא, ובעיקר זעיר אנפין ונוקביה (זו״ן), שעל ידו יורד השפע לעולמות. כל כוונה של הרש״ש מכוונת ליחוד כזה.",
+   "patterns": [
+    "זו\"ן",
+    "זווג",
+    "זיווג",
+    "זווגא",
+    "יחוד",
+    "ייחוד",
+    "יחודא",
+    "ייחודא",
+    "לייחדא",
+    "ליחדא",
+    "אב\"א",
+    "פב\"פ",
+    "פנים בפנים",
+    "אחור באחור"
+   ]
+  },
+  {
+   "id": "sefirot",
+   "en": "The ten sefirot",
+   "he": "עשר הספירות",
+   "def_en": "The ten attributes through which the light is revealed: Keter, Chochmah, Binah (with Da'at), Chesed, Gevurah, Tiferet, Netzach, Hod, Yesod, Malchut. Each one contains all ten.",
+   "def_he": "עשר המידות שבהן האור מתגלה: כתר, חכמה, בינה (ודעת), חסד, גבורה, תפארת, נצח, הוד, יסוד, מלכות. כל אחת כלולה מכולן.",
+   "patterns": [
+    "ספירות",
+    "ספירה",
+    "ספי'",
+    "י\"ס",
+    "עשר ספירות",
+    "ט\"ס",
+    "ספירן",
+    "כתרין"
+   ]
+  },
+  {
+   "id": "keter",
+   "en": "Keter",
+   "he": "כתר",
+   "def_en": "“Crown”: the highest sefirah, the will above wisdom; in Atzilut the configurations of Atik and Arich Anpin.",
+   "def_he": "הספירה העליונה, הרצון שלמעלה מן החכמה; באצילות פרצופי עתיק ואריך אנפין.",
+   "patterns": [
+    "כתר",
+    "כתרא",
+    "כתר עליון"
+   ]
+  },
+  {
+   "id": "chochmah-binah",
+   "en": "Chochmah and Binah",
+   "he": "חכמה ובינה",
+   "def_en": "“Wisdom” and “Understanding”: the point of beginning and its unfolding. Binah is “the World to Come” and “the Mother”; Da'at joins them, and together they are the three brains (חב״ד).",
+   "def_he": "נקודת הראשית והתפשטותה. הבינה היא „עלמא דאתי“ ו„אמא“; הדעת מחברת ביניהן, ושלושתן הן שלושת המוחין (חב״ד).",
+   "patterns": [
+    "חכמה",
+    "חכמתא",
+    "בינה",
+    "חו\"ב",
+    "חב\"ד",
+    "כחב\"ד",
+    "כח\"ב",
+    "עלמא דאתי"
+   ]
+  },
+  {
+   "id": "chesed-gevurah",
+   "en": "Chesed and Gevurah",
+   "he": "חסד וגבורה",
+   "def_en": "“Kindness” and “Strength”: the right and the left, the flow and its limit. The Rashash speaks of the chasadim and gevurot (חו״ג) that descend with the brains into Ze'ir Anpin and Nukva.",
+   "def_he": "הימין והשמאל, ההשפעה וגבולה. הרש״ש מדבר על החסדים והגבורות (חו״ג) היורדים עם המוחין לזעיר אנפין ולנוקביה.",
+   "patterns": [
+    "חסד",
+    "חסדים",
+    "גבורה",
+    "גבורות",
+    "חו\"ג",
+    "חג\"ת",
+    "חגת\"ם",
+    "דינא",
+    "דינין",
+    "דינים",
+    "רחמי",
+    "רחמים"
+   ]
+  },
+  {
+   "id": "tiferet",
+   "en": "Tiferet",
+   "he": "תפארת",
+   "def_en": "“Beauty”: the middle line that harmonizes right and left; the centre of Ze'ir Anpin, linked with Jacob and the Torah.",
+   "def_he": "הקו האמצעי המכריע בין ימין לשמאל; מרכזו של זעיר אנפין, בחינת יעקב והתורה.",
+   "patterns": [
+    "תפארת",
+    "ת\"ת",
+    "קו האמצעי",
+    "עמודא דאמצעיתא"
+   ]
+  },
+  {
+   "id": "netzach-hod-yesod",
+   "en": "Netzach, Hod and Yesod",
+   "he": "נצח, הוד ויסוד",
+   "def_en": "The three lower sefirot of Ze'ir Anpin (נה״י). Yesod, “Foundation”, is the Righteous One (tzaddik), the channel of union, linked with Joseph.",
+   "def_he": "שלוש הספירות התחתונות של זעיר אנפין (נה״י). היסוד הוא הצדיק, צינור הזיווג, בחינת יוסף.",
+   "patterns": [
+    "נצח",
+    "הוד",
+    "יסוד",
+    "נה\"י",
+    "נהי\"ם",
+    "נח\"י",
+    "צדיק יסוד עולם",
+    "צדיק",
+    "ברית",
+    "אות ברית",
+    "יוסף"
+   ]
+  },
+  {
+   "id": "malchut",
+   "en": "Malchut",
+   "he": "מלכות",
+   "def_en": "“Kingship”: the last sefirah, which receives everything and has nothing of its own; the root of the worlds below. In the Zohar: David, the moon, the Shechinah.",
+   "def_he": "הספירה האחרונה, המקבלת הכול ואין לה מעצמה כלום; שורש העולמות שלמטה. בזוהר: דוד, הלבנה, השכינה.",
+   "patterns": [
+    "מלכות",
+    "מל'",
+    "מלכותא",
+    "מלכו'",
+    "דוד מלכא"
+   ]
+  },
+  {
+   "id": "partzufim",
+   "en": "Configurations (partzufim)",
+   "he": "פרצופים",
+   "def_en": "“Faces”: the sefirot rebuilt after the breaking as complete figures, each with its own ten sefirot, that clothe one another: Atik, Arich Anpin, Abba and Imma, Ze'ir Anpin, Nukva.",
+   "def_he": "הספירות שנבנו מחדש אחרי השבירה כקומות שלמות, כל אחת בעשר ספירות, המלבישות זו את זו: עתיק, אריך אנפין, אבא ואמא, זעיר אנפין ונוקביה.",
+   "patterns": [
+    "פרצוף",
+    "פרצופים",
+    "פרצופי",
+    "פרצו'",
+    "אנפין"
+   ]
+  },
+  {
+   "id": "worlds",
+   "en": "The four worlds (ABYA)",
+   "he": "ארבעה עולמות (אבי״ע)",
+   "def_en": "Atzilut (emanation), Beri'ah (creation), Yetzirah (formation) and Asiyah (action): four levels of reality, each a garment of the one above it.",
+   "def_he": "אצילות, בריאה, יצירה ועשייה: ארבע מדרגות של המציאות, כל אחת לבוש לשלמעלה ממנה.",
+   "patterns": [
+    "אצילות",
+    "אצי'",
+    "בריאה",
+    "יצירה",
+    "עשייה",
+    "עשיה",
+    "אבי\"ע",
+    "בי\"ע",
+    "עלמין",
+    "עולמות",
+    "עלמא דאתגליא",
+    "עלמא דאתכסיא"
+   ]
+  },
+  {
+   "id": "shevirah",
+   "en": "The breaking of the vessels",
+   "he": "שבירת הכלים",
+   "def_en": "The first vessels could not hold their light and broke; the Zohar's “kings who reigned in Edom before any king reigned over Israel” are these vessels. Their fallen sparks wait to be raised.",
+   "def_he": "הכלים הראשונים לא יכלו לקבל את אורם ונשברו; „המלכים אשר מלכו בארץ אדום“ שבזוהר הם הכלים האלה. הניצוצות שנפלו מהם ממתינים להעלאה.",
+   "patterns": [
+    "שבירת הכלים",
+    "שבירה",
+    "מלכין קדמאין",
+    "מקרה המלכים",
+    "מיתת המלכים",
+    "ביטול המלכים",
+    "מלכי אדום",
+    "ארץ אדום"
+   ]
+  },
+  {
+   "id": "tikkun",
+   "en": "Repair (tikkun)",
+   "he": "תיקון",
+   "def_en": "The rebuilding of the broken worlds into configurations, and the work of every person in prayer, Torah and deeds to complete it.",
+   "def_he": "בניין העולמות השבורים לפרצופים, ועבודתו של כל אדם בתפילה, בתורה ובמעשים להשלימו.",
+   "patterns": [
+    "תיקון",
+    "תקון",
+    "תיקונא",
+    "תקונא",
+    "תיקונים",
+    "לתקן",
+    "תקונין"
+   ]
+  },
+  {
+   "id": "klipot",
+   "en": "Shells and sparks (kelipot, birurim)",
+   "he": "קליפות ובירורים",
+   "def_en": "The “other side” holds the fallen sparks of holiness like a shell holds a fruit. Separating and raising them (birur) is the purpose of the commandments; 288 (רפ״ח) sparks are named as their sum.",
+   "def_he": "הסטרא אחרא אוחזת בניצוצות הקדושה שנפלו כקליפה האוחזת בפרי. בירורם והעלאתם הם תכלית המצוות; רפ״ח ניצוצין הם כללם.",
+   "patterns": [
+    "קליפה",
+    "קליפות",
+    "קלי'",
+    "סטרא אחרא",
+    "ס\"א",
+    "ניצוצות",
+    "נצוצות",
+    "ניצוצין",
+    "בירור",
+    "בירורים",
+    "רפ\"ח",
+    "מסאבא",
+    "זוהמא",
+    "מקטרג",
+    "מקטרגין",
+    "סמאל",
+    "ס\"מ",
+    "יצר הרע"
+   ]
+  },
+  {
+   "id": "names",
+   "en": "The divine names and their fillings",
+   "he": "השמות ומילואיהם",
+   "def_en": "The four-letter name (הוי״ה) written out with its letters “filled” gives the values 72 (ע״ב), 63 (ס״ג), 45 (מ״ה) and 52 (ב״ן), the inner structure of the configurations. Names in the kavanot are meditated, not spoken.",
+   "def_he": "שם הוי״ה כשאותיותיו נכתבות במילואן עולה ע״ב, ס״ג, מ״ה וב״ן, והם המבנה הפנימי של הפרצופים. השמות שבכוונות מכוונים במחשבה ואינם נאמרים בפה.",
+   "patterns": [
+    "הוי\"ה",
+    "הויה",
+    "הויו\"ת",
+    "אהי\"ה",
+    "אדנ\"י",
+    "אלהי\"ם",
+    "מילוי",
+    "מלוי",
+    "ע\"ב",
+    "ס\"ג",
+    "מ\"ה",
+    "ב\"ן",
+    "שמא קדישא",
+    "שמא",
+    "יו\"ד",
+    "שם הוי\"ה"
+   ]
+  },
+  {
+   "id": "mayin-nukvin",
+   "en": "Feminine waters (mayin nukvin)",
+   "he": "מיין נוקבין",
+   "def_en": "The arousal from below that rises to awaken a union above; it is answered by the “masculine waters” (מ״ד) that descend. Prayer and good deeds raise mayin nukvin.",
+   "def_he": "ההתעוררות מלמטה העולה לעורר יחוד למעלה, ונענית במיין דכורין (מ״ד) היורדים. התפילה והמעשים הטובים מעלים מיין נוקבין.",
+   "patterns": [
+    "מיין נוקבין",
+    "מ\"ן",
+    "מיין דכורין",
+    "מ\"ד",
+    "אתערותא דלתתא",
+    "אתערותא"
+   ]
+  },
+  {
+   "id": "mochin",
+   "en": "The brains (mochin)",
+   "he": "המוחין",
+   "def_en": "The lights of Chochmah, Binah and Da'at that enter Ze'ir Anpin and Nukva and make them grow from “smallness” (katnut) to “greatness” (gadlut).",
+   "def_he": "אורות חכמה, בינה ודעת הנכנסים בזעיר אנפין ובנוקביה ומגדלים אותם מקטנות לגדלות.",
+   "patterns": [
+    "מוחין",
+    "מוחא",
+    "מוחי",
+    "גדלות",
+    "קטנות",
+    "עיבור",
+    "יניקה",
+    "צלם"
+   ]
+  },
+  {
+   "id": "lights-vessels",
+   "en": "Lights and vessels",
+   "he": "אורות וכלים",
+   "def_en": "Every configuration is light clothed in vessels; inner light (אור פנימי) fills the vessel, surrounding light (אור מקיף) encircles it.",
+   "def_he": "כל פרצוף הוא אור המלובש בכלים; האור הפנימי ממלא את הכלי, והאור המקיף מסובב אותו.",
+   "patterns": [
+    "כלים",
+    "אורות",
+    "מקיף",
+    "מקיפים",
+    "אור פנימי",
+    "אור מקיף",
+    "בוצינא",
+    "נהורא"
+   ]
+  },
+  {
+   "id": "soul-levels",
+   "en": "Levels of the soul",
+   "he": "מדרגות הנשמה",
+   "def_en": "Nefesh, Ruach, Neshamah, Chayah, Yechidah (נרנח״י): five levels of the soul, which correspond to the configurations and the worlds.",
+   "def_he": "נפש, רוח, נשמה, חיה, יחידה (נרנח״י): חמש מדרגות הנשמה, כנגד הפרצופים והעולמות.",
+   "patterns": [
+    "נרנח\"י",
+    "נר\"ן",
+    "נשמה",
+    "נשמתא",
+    "נשמתין",
+    "יחידה",
+    "נשמות"
+   ]
+  },
+  {
+   "id": "adam-harishon",
+   "en": "The first Adam",
+   "he": "אדם הראשון",
+   "def_en": "Adam's body and soul contained all souls; through his sin the sparks scattered, and the 613 limbs of every soul wait for their repair.",
+   "def_he": "גופו ונשמתו של אדם הראשון כללו את כל הנשמות; בחטאו נתפזרו הניצוצות, ותרי״ג אברי כל נשמה ממתינים לתיקונם.",
+   "patterns": [
+    "אדם הראשון",
+    "אדה\"ר",
+    "אדם קדמאה",
+    "חטא אדה\"ר"
+   ]
+  },
+  {
+   "id": "torah-mitzvot",
+   "en": "Torah and the 613 commandments",
+   "he": "התורה ותרי״ג המצוות",
+   "def_en": "The 613 commandments correspond to the 613 limbs and sinews of the soul and of the configurations; each draws its own light of Torah into its limb.",
+   "def_he": "תרי״ג המצוות כנגד תרי״ג אברים וגידים של הנשמה ושל הפרצופים; כל מצוה ממשיכה אור התורה המיוחד לאבר שלה.",
+   "patterns": [
+    "תרי\"ג",
+    "פקודין",
+    "פקודא",
+    "מצוות",
+    "מצות",
+    "מצוה",
+    "אורייתא",
+    "תורה",
+    "תורה שבכתב",
+    "תורה שבעל פה"
+   ]
+  },
+  {
+   "id": "tefillah",
+   "en": "Prayer",
+   "he": "תפילה",
+   "def_en": "In the Zohar prayer is the ladder of union; in the Siddur HaRashash every word of the prayer carries a kavanah that raises the worlds step by step.",
+   "def_he": "בזוהר התפילה היא סולם היחוד; בסידור הרש״ש כל תיבה בתפילה נושאת כוונה המעלה את העולמות מדרגה אחר מדרגה.",
+   "patterns": [
+    "צלותא",
+    "צלותין",
+    "תפלה",
+    "תפילה",
+    "תפלת",
+    "שמונה עשרה",
+    "עמידה",
+    "צלי",
+    "מצלי"
+   ]
+  },
+  {
+   "id": "shema",
+   "en": "The Shema",
+   "he": "קריאת שמע",
+   "def_en": "“Hear, O Israel”: the declaration of the One; the Zohar reads it as the union of the six sides with the One, and the Rashash gives kavanot for every word.",
+   "def_he": "„שמע ישראל“: ייחוד ה׳; הזוהר קורא בו את יחוד שש הקצוות באחד, והרש״ש מכוון כל תיבה שבו.",
+   "patterns": [
+    "קריאת שמע",
+    "ק\"ש",
+    "שמע ישראל",
+    "יחודא עילאה",
+    "יחודא תתאה"
+   ]
+  },
+  {
+   "id": "shabbat",
+   "en": "Shabbat",
+   "he": "שבת",
+   "def_en": "The day on which the worlds rise of themselves; the Zohar calls it the bride and the queen, and the Siddur HaRashash has kavanot for its prayers and meals.",
+   "def_he": "היום שבו העולמות עולים מאליהם; הזוהר קורא לו כלה ומלכתא, ולסידור הרש״ש כוונות לתפילותיו ולסעודותיו.",
+   "patterns": [
+    "שבת",
+    "שבתא",
+    "שבתות",
+    "מלכתא"
+   ]
+  },
+  {
+   "id": "kavanah",
+   "en": "Intention (kavanah)",
+   "he": "כוונה",
+   "def_en": "The directed thought that joins a word or deed to its root above. The Siddur HaRashash prints the kavanot between the words of the prayer.",
+   "def_he": "המחשבה המכוונת המחברת תיבה או מעשה לשורשם למעלה. סידור הרש״ש מדפיס את הכוונות בין תיבות התפילה.",
+   "patterns": [
+    "כוונה",
+    "כונה",
+    "כוונות",
+    "כונות",
+    "יכוין",
+    "יכוון",
+    "לכוין",
+    "לשם יחוד",
+    "רעותא",
+    "רעו דלבא"
+   ]
+  },
+  {
+   "id": "nekudot",
+   "en": "Points and the world of Nekudim",
+   "he": "נקודות ועולם הנקודים",
+   "def_en": "The ten “points” that came from the eyes of Adam Kadmon, single and unconnected; it is in them that the vessels broke. Taamim, nekudot, tagin and otiot (טנת״א) are four kinds of light.",
+   "def_he": "עשר הנקודות שיצאו מעיני אדם קדמון, יחידות ובלתי מחוברות; בהן נשברו הכלים. טעמים, נקודות, תגין ואותיות (טנת״א) הם ארבעה מיני אור.",
+   "patterns": [
+    "נקודות",
+    "נקודים",
+    "נקודה",
+    "טנת\"א",
+    "טעמים",
+    "תגין",
+    "אותיות"
+   ]
+  },
+  {
+   "id": "patriarchs",
+   "en": "The patriarchs as sefirot",
+   "he": "האבות כספירות",
+   "def_en": "Abraham is Chesed, Isaac Gevurah, Jacob Tiferet; Moses and Aaron Netzach and Hod, Joseph Yesod, David Malchut. The Zohar reads the stories of the Torah through them.",
+   "def_he": "אברהם חסד, יצחק גבורה, יעקב תפארת; משה ואהרן נצח והוד, יוסף יסוד, דוד מלכות. הזוהר קורא בהם את סיפורי התורה.",
+   "patterns": [
+    "אבהן",
+    "אבות",
+    "אברהם",
+    "יצחק",
+    "יעקב",
+    "משה",
+    "אהרן",
+    "דוד"
+   ]
+  },
+  {
+   "id": "exile-redemption",
+   "en": "Exile and redemption",
+   "he": "גלות וגאולה",
+   "def_en": "The Shechinah is in exile with Israel; the redemption comes when all sparks are gathered and the union is complete.",
+   "def_he": "השכינה בגלות עם ישראל; הגאולה באה כאשר כל הניצוצות מתבררים והיחוד נשלם.",
+   "patterns": [
+    "גלותא",
+    "גלות",
+    "פורקנא",
+    "גאולה",
+    "גאולתא",
+    "משיח",
+    "משיחא"
+   ]
+  },
+  {
+   "id": "teshuvah",
+   "en": "Return (teshuvah)",
+   "he": "תשובה",
+   "def_en": "Return to the root; in the Zohar teshuvah is Binah, the Mother to whom everything returns.",
+   "def_he": "החזרה אל השורש; בזוהר התשובה היא הבינה, האם שהכול שב אליה.",
+   "patterns": [
+    "תשובה",
+    "תיובתא",
+    "בתיובתא",
+    "חוזר בתשובה"
+   ]
+  },
+  {
+   "id": "tzimtzum",
+   "en": "Contraction (tzimtzum)",
+   "he": "צמצום",
+   "def_en": "The Infinite's withdrawal that made room for the worlds; a single line (kav) of light then entered the empty space.",
+   "def_he": "סילוק אור אין סוף שפינה מקום לעולמות; אחר כך נכנס קו אחד של אור אל החלל.",
+   "patterns": [
+    "צמצום",
+    "צמצם",
+    "רשימו"
+   ]
+  }
+ ],
+ "abbreviations": {
+  "א\"א": [
+   "Arich Anpin",
+   "אריך אנפין"
+  ],
+  "א\"ק": [
+   "Adam Kadmon",
+   "אדם קדמון"
+  ],
+  "א\"ס": [
+   "Ein Sof",
+   "אין סוף"
+  ],
+  "או\"א": [
+   "Abba and Imma",
+   "אבא ואמא"
+  ],
+  "אבי\"ע": [
+   "Atzilut, Beri'ah, Yetzirah, Asiyah",
+   "אצילות בריאה יצירה עשיה"
+  ],
+  "בי\"ע": [
+   "Beri'ah, Yetzirah, Asiyah",
+   "בריאה יצירה עשיה"
+  ],
+  "ז\"א": [
+   "Ze'ir Anpin",
+   "זעיר אנפין"
+  ],
+  "זו\"ן": [
+   "Ze'ir Anpin and Nukva",
+   "זעיר אנפין ונוקביה"
+  ],
+  "נוק'": [
+   "Nukva",
+   "נוקבא"
+  ],
+  "ישסו\"ת": [
+   "Israel-Saba and Tevunah",
+   "ישראל סבא ותבונה"
+  ],
+  "חג\"ת": [
+   "Chesed, Gevurah, Tiferet",
+   "חסד גבורה תפארת"
+  ],
+  "חגת\"ם": [
+   "Chesed, Gevurah, Tiferet, Malchut",
+   "חסד גבורה תפארת מלכות"
+  ],
+  "נה\"י": [
+   "Netzach, Hod, Yesod",
+   "נצח הוד יסוד"
+  ],
+  "נהי\"ם": [
+   "Netzach, Hod, Yesod, Malchut",
+   "נצח הוד יסוד מלכות"
+  ],
+  "נח\"י": [
+   "Netzach, Hod, Yesod",
+   "נצח הוד יסוד"
+  ],
+  "חב\"ד": [
+   "Chochmah, Binah, Da'at",
+   "חכמה בינה דעת"
+  ],
+  "כחב\"ד": [
+   "Keter, Chochmah, Binah, Da'at",
+   "כתר חכמה בינה דעת"
+  ],
+  "כח\"ב": [
+   "Keter, Chochmah, Binah",
+   "כתר חכמה בינה"
+  ],
+  "חח\"ן": [
+   "Chochmah, Chesed, Netzach (the right line)",
+   "חכמה חסד נצח (קו ימין)"
+  ],
+  "בג\"ה": [
+   "Binah, Gevurah, Hod (the left line)",
+   "בינה גבורה הוד (קו שמאל)"
+  ],
+  "דת\"י": [
+   "Da'at, Tiferet, Yesod (the middle line)",
+   "דעת תפארת יסוד (קו אמצעי)"
+  ],
+  "חו\"ב": [
+   "Chochmah and Binah",
+   "חכמה ובינה"
+  ],
+  "חו\"ג": [
+   "chasadim and gevurot",
+   "חסדים וגבורות"
+  ],
+  "ת\"ת": [
+   "Tiferet",
+   "תפארת"
+  ],
+  "מל'": [
+   "Malchut",
+   "מלכות"
+  ],
+  "ו\"ק": [
+   "the six extremities (six lower sefirot)",
+   "ששה קצוות"
+  ],
+  "ג\"ר": [
+   "the three upper sefirot",
+   "שלש ראשונות"
+  ],
+  "ז\"ת": [
+   "the seven lower sefirot",
+   "שבע תחתונות"
+  ],
+  "ז\"ס": [
+   "seven sefirot",
+   "שבע ספירות"
+  ],
+  "י\"ס": [
+   "ten sefirot",
+   "עשר ספירות"
+  ],
+  "ט\"ס": [
+   "nine sefirot",
+   "תשע ספירות"
+  ],
+  "ספי'": [
+   "sefirah",
+   "ספירה"
+  ],
+  "בחי'": [
+   "aspect",
+   "בחינה"
+  ],
+  "אצי'": [
+   "Atzilut",
+   "אצילות"
+  ],
+  "פרצו'": [
+   "configuration",
+   "פרצוף"
+  ],
+  "נרנח\"י": [
+   "Nefesh, Ruach, Neshamah, Chayah, Yechidah",
+   "נפש רוח נשמה חיה יחידה"
+  ],
+  "נר\"ן": [
+   "Nefesh, Ruach, Neshamah",
+   "נפש רוח נשמה"
+  ],
+  "הוי\"ה": [
+   "the four-letter name",
+   "שם הוי״ה"
+  ],
+  "הויו\"ת": [
+   "four-letter names",
+   "שמות הוי״ה"
+  ],
+  "אהי\"ה": [
+   "the name Ehyeh",
+   "שם אהי״ה"
+  ],
+  "אדנ\"י": [
+   "the name Adonai",
+   "שם אדנ״י"
+  ],
+  "אלהי\"ם": [
+   "the name Elohim",
+   "שם אלהי״ם"
+  ],
+  "ע\"ב": [
+   "72, the name filled with yods",
+   "ע״ב, מילוי יודי״ן"
+  ],
+  "ס\"ג": [
+   "63, the name filled with yods and an alef",
+   "ס״ג, מילוי יודי״ן ואל״ף"
+  ],
+  "מ\"ה": [
+   "45, the name filled with alefs",
+   "מ״ה, מילוי אלפי״ן"
+  ],
+  "ב\"ן": [
+   "52, the name filled with heis",
+   "ב״ן, מילוי ההי״ן"
+  ],
+  "קס\"א": [
+   "161, Ehyeh filled with yods",
+   "קס״א, אהי״ה במילוי יודי״ן"
+  ],
+  "קנ\"א": [
+   "151, Ehyeh filled with heis",
+   "קנ״א, אהי״ה במילוי ההי״ן"
+  ],
+  "קמ\"ג": [
+   "143, Ehyeh filled with alefs",
+   "קמ״ג, אהי״ה במילוי אלפי״ן"
+  ],
+  "מ\"ב": [
+   "the 42-letter name",
+   "שם מ״ב"
+  ],
+  "יו\"ד": [
+   "the letter yod",
+   "האות יו״ד"
+  ],
+  "ה\"א": [
+   "the letter hei",
+   "האות ה״א"
+  ],
+  "י\"ה": [
+   "the letters yod-hei",
+   "האותיות י״ה"
+  ],
+  "ו\"ה": [
+   "the letters vav-hei",
+   "האותיות ו״ה"
+  ],
+  "יה\"ו": [
+   "the letters yod-hei-vav",
+   "האותיות יה״ו"
+  ],
+  "מ\"ן": [
+   "feminine waters",
+   "מיין נוקבין"
+  ],
+  "מ\"ד": [
+   "masculine waters",
+   "מיין דכורין"
+  ],
+  "תרי\"ג": [
+   "613",
+   "שש מאות ושלש עשרה"
+  ],
+  "רפ\"ח": [
+   "288 (sparks)",
+   "רפ״ח ניצוצין"
+  ],
+  "אב\"א": [
+   "back to back",
+   "אחור באחור"
+  ],
+  "פב\"פ": [
+   "face to face",
+   "פנים בפנים"
+  ],
+  "אח\"פ": [
+   "ears, nose and mouth",
+   "אוזן חוטם פה"
+  ],
+  "טנת\"א": [
+   "cantillation, vowels, crowns, letters",
+   "טעמים נקודות תגין אותיות"
+  ],
+  "ק\"ש": [
+   "the Shema",
+   "קריאת שמע"
+  ],
+  "אדה\"ר": [
+   "the first Adam",
+   "אדם הראשון"
+  ],
+  "קב\"ה": [
+   "the Holy One, blessed be He",
+   "הקדוש ברוך הוא"
+  ],
+  "קוב\"ה": [
+   "the Holy One, blessed be He",
+   "קודשא בריך הוא"
+  ],
+  "קבה\"ו": [
+   "the Holy One, blessed be He",
+   "קודשא בריך הוא"
+  ],
+  "ס\"א": [
+   "the other side",
+   "סטרא אחרא"
+  ],
+  "ע\"ח": [
+   "Etz Chaim",
+   "עץ חיים"
+  ],
+  "בע\"ח": [
+   "in Etz Chaim",
+   "בעץ חיים"
+  ],
+  "מבו\"ש": [
+   "Mevo She'arim",
+   "מבוא שערים"
+  ],
+  "פע\"ח": [
+   "Pri Etz Chaim",
+   "פרי עץ חיים"
+  ],
+  "האר\"י": [
+   "the Ari (R. Isaac Luria)",
+   "האר״י ז״ל"
+  ],
+  "הרח\"ו": [
+   "R. Chaim Vital",
+   "רבי חיים ויטאל"
+  ],
+  "רשב\"י": [
+   "R. Shimon bar Yochai",
+   "רבי שמעון בר יוחאי"
+  ],
+  "ע\"י": [
+   "through",
+   "על ידי"
+  ],
+  "ע\"ד": [
+   "in the manner of",
+   "על דרך"
+  ],
+  "עד\"ז": [
+   "in this manner",
+   "על דרך זה"
+  ],
+  "כעד\"ז": [
+   "in this manner",
+   "כעל דרך זה"
+  ],
+  "כו'": [
+   "etc.",
+   "וכולי"
+  ],
+  "הנז'": [
+   "the aforementioned",
+   "הנזכר"
+  ],
+  "הנז\"ל": [
+   "mentioned above",
+   "הנזכר לעיל"
+  ],
+  "כנז\"ל": [
+   "as mentioned above",
+   "כנזכר לעיל"
+  ],
+  "כנ\"ל": [
+   "as above",
+   "כנזכר לעיל"
+  ],
+  "הנ\"ל": [
+   "the above",
+   "הנזכר לעיל"
+  ],
+  "נת\"ל": [
+   "explained above",
+   "נתבאר לעיל"
+  ],
+  "ז\"ל": [
+   "of blessed memory",
+   "זכרונו לברכה"
+  ],
+  "זלה\"ה": [
+   "his memory for the life of the World to Come",
+   "זכרונו לחיי העולם הבא"
+  ],
+  "ע\"ה": [
+   "peace be upon him",
+   "עליו השלום"
+  ],
+  "מ\"ש": [
+   "what is written",
+   "מה שכתב"
+  ],
+  "כמ\"ש": [
+   "as is written",
+   "כמו שכתב"
+  ],
+  "עמ\"ש": [
+   "see what is written",
+   "עיין מה שכתב"
+  ],
+  "ע\"ש": [
+   "see there",
+   "עיין שם"
+  ],
+  "יעו\"ש": [
+   "see there",
+   "יעויין שם"
+  ],
+  "עכ\"ל": [
+   "end of quotation",
+   "עד כאן לשונו"
+  ],
+  "וז\"ל": [
+   "and these are his words",
+   "וזה לשונו"
+  ],
+  "אח\"כ": [
+   "afterwards",
+   "אחר כך"
+  ],
+  "ג\"כ": [
+   "also",
+   "גם כן"
+  ],
+  "ר\"ל": [
+   "that is to say",
+   "רוצה לומר"
+  ],
+  "צ\"ל": [
+   "it should read",
+   "צריך לומר"
+  ],
+  "ע\"כ": [
+   "therefore / until here",
+   "על כן / עד כאן"
+  ],
+  "א\"כ": [
+   "if so",
+   "אם כן"
+  ],
+  "אע\"פ": [
+   "although",
+   "אף על פי"
+  ],
+  "בע\"ה": [
+   "with God's help",
+   "בעזרת השם"
+  ],
+  "ח\"ו": [
+   "God forbid",
+   "חס ושלום"
+  ],
+  "גי'": [
+   "numerical value",
+   "גימטריא"
+  ],
+  "בגי'": [
+   "in numerical value",
+   "בגימטריא"
+  ],
+  "פי'": [
+   "explanation",
+   "פירוש"
+  ],
+  "אפי'": [
+   "even",
+   "אפילו"
+  ],
+  "ק\"ק": [
+   "holy of holies",
+   "קודש קדשים"
+  ],
+  "ר\"ה": [
+   "Rosh Hashanah",
+   "ראש השנה"
+  ],
+  "ל\"ב": [
+   "32 (paths of wisdom)",
+   "ל״ב נתיבות"
+  ],
+  "נ\"ב": [
+   "note",
+   "נ״ב, נוסף בגליון"
+  ],
+  "עכ\"פ": [
+   "at any rate",
+   "על כל פנים"
+  ],
+  "מ\"ע": [
+   "positive commandment",
+   "מצות עשה"
+  ],
+  "ב\"ה": [
+   "blessed be He",
+   "ברוך הוא"
+  ],
+  "יתב\"ש": [
+   "blessed be His name",
+   "יתברך שמו"
+  ]
+ }
+}

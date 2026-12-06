@@ -75,7 +75,8 @@ class ParashahTests(unittest.TestCase):
             self.assertIn(f'id="{key}" data-pane="{key}"', standalone)
         expected = {"chumash": 'lang="he" dir="rtl"><b>בראשית.</b>', "moharan": "Happy are those",
                     "zohar": "https://dailyzohar.com/parasha/x/", "sichos": "https://www.chabad.org/x",
-                    "sulam": "Sulam_on_Zohar", "classical": "Mikdash_Melekh_on_Zohar", "reference": "https://moriahise.github.io/Jastrow/"}
+                    "sulam": "Sulam_on_Zohar", "classical": "Mikdash_Melekh_on_Zohar", "reference": "https://moriahise.github.io/Jastrow/",
+                    "rashash": "rashash/nahar-shalom/"}
         for key, _, _ in parashah_panel.TABS:
             self.assertIn(expected[key], standalone)
 

@@ -87,3 +87,14 @@ python reader/parashah_panel.py --site _site
 - [Zohar Chadash – Ausgaben-API](https://www.sefaria.org/api/texts/versions/Zohar_Chadash)
 - [Tikkunei Zohar – Ausgaben-API](https://www.sefaria.org/api/texts/versions/Tikkunei_Zohar)
 - [DailyZohar: eigene Beschreibung des freien Studienangebots](https://dailyzohar.com/about/)
+
+## Ergänzung 6.12.2026 · Lehrhaus und Rashash-Bibliothek
+
+| Werk / Ausgabe | Nachgewiesene Metadaten | Umsetzung |
+|---|---|---|
+| Zohar, Englisch: *The Zohar; London, Soncino Press, 1933* | **Public Domain** (Sefaria-Export) | Lokal importiert, nur im geführten Lernen. Absatznummern geprüft gegen die Lektionen; fehlende Soncino-Absätze bleiben leer. |
+| Nahar Shalom (R. Shalom Sharabi), Hebräisch | Werk gemeinfrei (1806); Digitalisat aus der Otzaria-Bibliothek ohne eigene Lizenzangabe | Vollständig lokal, mit Commit und SHA-256 der Quelle. Englisch nur nach Freigabe. |
+| Siddur HaRashash, Transkriptionen des azara-Projekts | Vom Nutzer zur Einbindung übergeben; Scans bleiben bei azara | Text ohne PDFs, Status der Niqqud-Arbeitsfassung sichtbar. |
+| Glossar | Eigene Lesehilfe (KI-gestützt) | Als Erklärung gekennzeichnet, nicht als Übersetzung. |
+
+**Freigabe vom 6.12.2026:** Mario hat die Veröffentlichung der englischen Übersetzungen von Nahar Shalom und dem Siddur HaRashash erteilt, als stehende Freigabe für alle Durchgänge. Sie ist in `reader/lehrhaus/translations/*.en.json` unter `approval` vermerkt. Die Übersetzung ist KI-gestützt und wird auf den Seiten so ausgewiesen. Für andere Texte des Repos gilt weiterhin die bisherige Regel. Einzelne Absätze lassen sich mit `revoke` zurücknehmen, die stehende Freigabe mit `withdraw-all` beenden. Details: [reader/lehrhaus/README.md](../lehrhaus/README.md).

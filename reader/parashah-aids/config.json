@@ -33,6 +33,11 @@
       "he": "ליקוטי מוהר״ן"
     },
     {
+      "key": "rashash",
+      "en": "Rashash",
+      "he": "הרש״ש"
+    },
+    {
       "key": "reference",
       "en": "Reference",
       "he": "כלי עזר"
@@ -42,5 +47,6 @@
     "en": "ZOHAR",
     "he": "זוהר",
     "mark": "ז"
-  }
+  },
+  "learn": true
 }

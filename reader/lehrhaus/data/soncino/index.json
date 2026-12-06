@@ -1,0 +1,285 @@
+{
+ "version": "The Zohar; London, Soncino Press, 1933",
+ "license": "Public Domain",
+ "url": "https://www.sefaria.org/Zohar",
+ "sha256": "4787ccdfb81a44f5da26350b231cccf740426587a1450a18f409fd15b98fad04",
+ "fetched": "2026-12-06",
+ "sections": [
+  {
+   "section": "Introduction",
+   "slug": "introduction",
+   "paragraphs": 258,
+   "translated": 258
+  },
+  {
+   "section": "Bereshit",
+   "slug": "bereshit",
+   "paragraphs": 760,
+   "translated": 701
+  },
+  {
+   "section": "Noach",
+   "slug": "noach",
+   "paragraphs": 372,
+   "translated": 358
+  },
+  {
+   "section": "Lech Lecha",
+   "slug": "lech-lecha",
+   "paragraphs": 383,
+   "translated": 381
+  },
+  {
+   "section": "Vayera",
+   "slug": "vayera",
+   "paragraphs": 359,
+   "translated": 323
+  },
+  {
+   "section": "Chayei Sara",
+   "slug": "chayei-sara",
+   "paragraphs": 230,
+   "translated": 168
+  },
+  {
+   "section": "Toldot",
+   "slug": "toldot",
+   "paragraphs": 168,
+   "translated": 161
+  },
+  {
+   "section": "Vayetzei",
+   "slug": "vayetzei",
+   "paragraphs": 328,
+   "translated": 307
+  },
+  {
+   "section": "Vayishlach",
+   "slug": "vayishlach",
+   "paragraphs": 278,
+   "translated": 272
+  },
+  {
+   "section": "Vayeshev",
+   "slug": "vayeshev",
+   "paragraphs": 285,
+   "translated": 280
+  },
+  {
+   "section": "Miketz",
+   "slug": "miketz",
+   "paragraphs": 269,
+   "translated": 255
+  },
+  {
+   "section": "Vayigash",
+   "slug": "vayigash",
+   "paragraphs": 134,
+   "translated": 124
+  },
+  {
+   "section": "Vayechi",
+   "slug": "vayechi",
+   "paragraphs": 674,
+   "translated": 648
+  },
+  {
+   "section": "Shemot",
+   "slug": "shemot",
+   "paragraphs": 389,
+   "translated": 371
+  },
+  {
+   "section": "Vaera",
+   "slug": "vaera",
+   "paragraphs": 196,
+   "translated": 177
+  },
+  {
+   "section": "Bo",
+   "slug": "bo",
+   "paragraphs": 218,
+   "translated": 206
+  },
+  {
+   "section": "Beshalach",
+   "slug": "beshalach",
+   "paragraphs": 467,
+   "translated": 424
+  },
+  {
+   "section": "Yitro",
+   "slug": "yitro",
+   "paragraphs": 507,
+   "translated": 395
+  },
+  {
+   "section": "Mishpatim",
+   "slug": "mishpatim",
+   "paragraphs": 431,
+   "translated": 355
+  },
+  {
+   "section": "Terumah",
+   "slug": "terumah",
+   "paragraphs": 833,
+   "translated": 806
+  },
+  {
+   "section": "Sifra DiTzniuta",
+   "slug": "sifra-ditzniuta",
+   "paragraphs": 2,
+   "translated": 2
+  },
+  {
+   "section": "Tetzaveh",
+   "slug": "tetzaveh",
+   "paragraphs": 101,
+   "translated": 74
+  },
+  {
+   "section": "Ki Tisa",
+   "slug": "ki-tisa",
+   "paragraphs": 101,
+   "translated": 96
+  },
+  {
+   "section": "Vayakhel",
+   "slug": "vayakhel",
+   "paragraphs": 496,
+   "translated": 491
+  },
+  {
+   "section": "Pekudei",
+   "slug": "pekudei",
+   "paragraphs": 460,
+   "translated": 410
+  },
+  {
+   "section": "Vayikra",
+   "slug": "vayikra",
+   "paragraphs": 342,
+   "translated": 315
+  },
+  {
+   "section": "Tzav",
+   "slug": "tzav",
+   "paragraphs": 100,
+   "translated": 85
+  },
+  {
+   "section": "Shmini",
+   "slug": "shmini",
+   "paragraphs": 116,
+   "translated": 104
+  },
+  {
+   "section": "Tazria",
+   "slug": "tazria",
+   "paragraphs": 175,
+   "translated": 152
+  },
+  {
+   "section": "Metzora",
+   "slug": "metzora",
+   "paragraphs": 56,
+   "translated": 47
+  },
+  {
+   "section": "Achrei Mot",
+   "slug": "achrei-mot",
+   "paragraphs": 372,
+   "translated": 343
+  },
+  {
+   "section": "Kedoshim",
+   "slug": "kedoshim",
+   "paragraphs": 98,
+   "translated": 93
+  },
+  {
+   "section": "Emor",
+   "slug": "emor",
+   "paragraphs": 268,
+   "translated": 248
+  },
+  {
+   "section": "Behar",
+   "slug": "behar",
+   "paragraphs": 26,
+   "translated": 26
+  },
+  {
+   "section": "Bechukotai",
+   "slug": "bechukotai",
+   "paragraphs": 58,
+   "translated": 56
+  },
+  {
+   "section": "Bamidbar",
+   "slug": "bamidbar",
+   "paragraphs": 77,
+   "translated": 74
+  },
+  {
+   "section": "Nasso",
+   "slug": "nasso",
+   "paragraphs": 123,
+   "translated": 120
+  },
+  {
+   "section": "Beha'alotcha",
+   "slug": "behaalotcha",
+   "paragraphs": 103,
+   "translated": 99
+  },
+  {
+   "section": "Sh'lach",
+   "slug": "shlach",
+   "paragraphs": 144,
+   "translated": 112
+  },
+  {
+   "section": "Korach",
+   "slug": "korach",
+   "paragraphs": 34,
+   "translated": 29
+  },
+  {
+   "section": "Chukat",
+   "slug": "chukat",
+   "paragraphs": 67,
+   "translated": 55
+  },
+  {
+   "section": "Balak",
+   "slug": "balak",
+   "paragraphs": 481,
+   "translated": 439
+  },
+  {
+   "section": "Pinchas",
+   "slug": "pinchas",
+   "paragraphs": 132,
+   "translated": 98
+  },
+  {
+   "section": "Vaetchanan",
+   "slug": "vaetchanan",
+   "paragraphs": 163,
+   "translated": 146
+  },
+  {
+   "section": "Vayeilech",
+   "slug": "vayeilech",
+   "paragraphs": 41,
+   "translated": 37
+  },
+  {
+   "section": "Ha'Azinu",
+   "slug": "haazinu",
+   "paragraphs": 64,
+   "translated": 61
+  }
+ ]
+}

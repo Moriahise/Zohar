@@ -35,6 +35,12 @@ HEBREW_DIGITS = [(400, "ת"), (300, "ש"), (200, "ר"), (100, "ק"), (90, "צ"),
                  (40, "מ"), (30, "ל"), (20, "כ"), (10, "י"), (9, "ט"), (8, "ח"), (7, "ז"), (6, "ו"), (5, "ה"), (4, "ד"),
                  (3, "ג"), (2, "ב"), (1, "א")]
 TABS = [(t["key"], t["en"], t["he"]) for t in CONFIG["tabs"]]
+LEARN = bool(CONFIG.get("learn"))
+
+
+def lehrhaus():
+    from reader.lehrhaus import build as lehrhaus_build   # guided learning and the Rashash library (Zohar only)
+    return lehrhaus_build
 TITLE, BUTTON = CONFIG["title"], CONFIG["button"]
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' ; "
        "font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
@@ -193,7 +199,8 @@ def panes(r):
               "moharan": lambda: moharan_pane(r, (r["en"], r["he"])), "sichos": lambda: sichos_pane(r),
               "sulam": lambda: zohar_resources.sulam_pane(r, bi),
               "classical": lambda: zohar_resources.classical_pane(r, bi),
-              "reference": lambda: zohar_resources.reference_pane(r, bi)}
+              "reference": lambda: zohar_resources.reference_pane(r, bi),
+              "rashash": lambda: lehrhaus().rashash_pane(r, bi)}
     return {key: makers[key]() for key, _, _ in TABS}
 
 
@@ -273,12 +280,14 @@ def build(site):
         return 0
     for name in ("parashah.css", "parashah.js"):
         shutil.copyfile(AIDS / "assets" / name, site / "assets" / name)
+    catalogue = json.loads((site / "data/catalogue.json").read_text())
+    if LEARN:
+        lehrhaus().prepare(site, catalogue["editions"])
     for r in entries.values():
         out = site / "parashah" / r["slug"]
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(parashah_page(r))
     zohar_resources.build_introduction(site, bi)
-    catalogue = json.loads((site / "data/catalogue.json").read_text())
     enriched, skipped = 0, []
     for edition in catalogue["editions"]:
         page = site / "shiur" / edition["id"] / "index.html"
@@ -289,10 +298,11 @@ def build(site):
             skipped.append(edition["id"])
             continue
         enriched += enrich(page, found)
+    learning = lehrhaus().build(site, catalogue, entries, resolve) if LEARN else {}
     total = sum(p.stat().st_size for p in site.rglob("*") if p.is_file())
     if total >= (MAX_READER_BYTES or 80_000_000):
         raise ValueError(f"Reader size limit exceeded: {total} bytes")
-    print(json.dumps({"parashot": len(entries), "lessons": enriched, "skipped": skipped, "bytes": total}))
+    print(json.dumps({"parashot": len(entries), "lessons": enriched, "skipped": skipped, "bytes": total, **learning}))
     return enriched
 
 

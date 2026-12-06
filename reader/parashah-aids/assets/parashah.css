@@ -104,3 +104,12 @@ html.pa-ready.pa-is-open .pa-launcher{display:none}
 
 /* Source navigation and the complete available English introduction. */
 .pa-resource-scope{display:block;color:var(--gold);font-size:10px;margin-bottom:7px}.pa-card,.pa-ref{overflow-wrap:anywhere}.pa-intro-nav{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 35px}.pa-intro-nav a{border:1px solid var(--line);padding:4px 8px;min-width:32px;text-align:center}.pa-introduction h2{margin:2rem 0 1rem}.pa-intro-paragraph{padding:1rem 0;border-bottom:1px solid var(--line);scroll-margin-top:24px}.pa-source-en{font-family:var(--serif);font-size:18px;line-height:1.9;margin-top:.7rem}.pa-source-en i{font-size:.95em}.pa-introduction .pa-credit{overflow-wrap:anywhere}.pa-tabs:focus-within{scrollbar-width:thin}
+/* Rashash tab: concepts of the Parashah's Zohar, linked to Nahar Shalom and the Siddur HaRashash. */
+.pa-rs-concept{padding:12px 0;border-bottom:1px solid var(--line)}
+.pa-rs-term{font-family:var(--serif);font-size:17px;margin:0 0 4px}
+.pa-rs-term .l-he{font-family:var(--he);font-size:20px}
+.pa-rs-def{font-size:13px;color:var(--muted);margin:0 0 6px}
+.pa-rs-def .l-he{font-size:17px}
+.pa-rs-links{font-size:12px}
+.pa-rs-term a,.pa-rs-links a{text-decoration:underline;text-underline-offset:3px}
+html[data-mode=parallel] .pa-rs-links .l-he{display:inline;margin-inline-start:.3em}
