@@ -117,6 +117,19 @@
       },
       "target_shabbat": "2026-12-05",
       "category": "zohar"
+    },
+    {
+      "id": "5787-2026-12-12",
+      "title": {
+        "en": "From the edge of darkness to a clearer encounter",
+        "he": "מקצה החושך אל מפגש מתבהר"
+      },
+      "parashah": {
+        "en": "Mikeitz",
+        "he": "מקץ"
+      },
+      "target_shabbat": "2026-12-12",
+      "category": "zohar"
     }
   ]
 }
