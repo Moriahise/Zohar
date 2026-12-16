@@ -130,6 +130,19 @@
       },
       "target_shabbat": "2026-12-12",
       "category": "zohar"
+    },
+    {
+      "id": "5787-2026-12-19",
+      "title": {
+        "en": "Approach, nourishment and a future held in tears",
+        "he": "גישה, מזון ועתיד הנישא בדמעות"
+      },
+      "parashah": {
+        "en": "Vayigash",
+        "he": "ויגש"
+      },
+      "target_shabbat": "2026-12-19",
+      "category": "zohar"
     }
   ]
 }
