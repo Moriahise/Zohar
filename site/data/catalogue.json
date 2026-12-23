@@ -143,6 +143,19 @@
       },
       "target_shabbat": "2026-12-19",
       "category": "zohar"
+    },
+    {
+      "id": "5787-2026-12-26",
+      "title": {
+        "en": "A life entrusted to days, blessing and covenant",
+        "he": "חיים המופקדים בימים, בברכה ובברית"
+      },
+      "parashah": {
+        "en": "Vayechi",
+        "he": "ויחי"
+      },
+      "target_shabbat": "2026-12-26",
+      "category": "zohar"
     }
   ]
 }
