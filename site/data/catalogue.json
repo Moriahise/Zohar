@@ -156,6 +156,19 @@
       },
       "target_shabbat": "2026-12-26",
       "category": "zohar"
+    },
+    {
+      "id": "5787-2027-01-02",
+      "title": {
+        "en": "Light, separation and a people who endure",
+        "he": "אור, פירוד ועם העומד בסבל"
+      },
+      "parashah": {
+        "en": "Shemos",
+        "he": "שמות"
+      },
+      "target_shabbat": "2027-01-02",
+      "category": "zohar"
     }
   ]
 }
